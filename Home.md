@@ -30,6 +30,9 @@ removed code:
 ```
 
 ```
+  const [friendsDict, setFriendsDict] = useState({});
+
+
       let newFriendsDict = {};
       conversations.forEach(convo => {
         if (convo.user_emails.length) {
