@@ -50,6 +50,16 @@ removed code:
         }  
       })
 
+      let newFriendsDict = {};
+      conversation.user_emails.forEach(email => {
+        if (!friendsDict[email]) {
+          newFriendsDict[email] = {online: false};
+        }
+      })
+      setFriendsDict({
+        ...friendsDict,
+        ...newFriendsDict
+      });
 
   const addFriendOnline = (email) => {
     if (friendsDict[email] && !friendsDict[email]['online']) {
