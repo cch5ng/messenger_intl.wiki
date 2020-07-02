@@ -28,3 +28,35 @@ removed code:
   // }
 
 ```
+
+```
+  const addFriendOnline = (email) => {
+    if (friendsDict[email] && !friendsDict[email]['online']) {
+      setFriendsDict({
+        ...friendsDict,
+        [email]: {online: true}
+      })
+    }
+  }
+
+  const removeFriendOnline = (email) => {
+    if (friendsDict[email] && friendsDict[email]['online']) {
+      setFriendsDict({
+        ...friendsDict,
+        [email]: {online: false}
+      })
+    }
+  }
+
+
+```
+
+```
+//else if (data.action === 'user connected') {
+    //   console.log('data', data)
+    //   socket.broadcast.emit('friend connected', data)
+    // } else if (data.action === 'user disconnected') {
+    //   console.log('data', data)
+    //   socket.broadcast.emit('friend disconnected', data)
+    // }
+```
