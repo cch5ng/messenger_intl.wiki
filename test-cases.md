@@ -14,6 +14,16 @@
 
 ### login
 
+* invalid user (not registered)
+
+* empty email
+
+* invalid email (format)
+
+* password empty
+
+* jwt returned
+
 ### referral id
 
 
