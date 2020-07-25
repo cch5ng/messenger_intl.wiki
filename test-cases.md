@@ -1,6 +1,6 @@
 ## user
 
-### registration
+### X-registration
 
 * required fields data has been sent
 
