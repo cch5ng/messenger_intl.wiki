@@ -24,8 +24,13 @@
 
 * jwt returned
 
-### referral id
+### misc user
 
+   * referral id
+
+   * language
+
+   * register with referral id
 
 ## invitations
 
