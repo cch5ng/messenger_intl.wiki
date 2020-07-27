@@ -36,7 +36,9 @@
 
    * send invitation to user
 
-      * email array (recipies) should not be empty
+      * email array (recipients) should not be empty
+
+      * email array (recipients); all values should be valid emails
 
       * email + internal
 
