@@ -34,4 +34,13 @@
 
 ## invitations
 
+   * send invitation to user
+
+      * email + internal
+
+      * internal
+
+      * email
+
+
 ## conversations
