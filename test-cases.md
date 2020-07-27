@@ -36,6 +36,8 @@
 
    * send invitation to user
 
+      * email array (recipies) should not be empty
+
       * email + internal
 
       * internal
