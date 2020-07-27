@@ -42,5 +42,15 @@
 
       * email
 
+   * get invitations sent to user
+
+   * get invitations sent by user
+
+   * get user contacts
+
+   * accept invitation
+
+   * reject invitation
+
 
 ## conversations
