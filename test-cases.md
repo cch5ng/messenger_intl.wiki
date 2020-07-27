@@ -24,7 +24,7 @@
 
 * jwt returned
 
-### misc user
+### X-misc user
 
    * referral id
 
