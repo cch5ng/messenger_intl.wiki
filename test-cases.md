@@ -34,6 +34,38 @@
 
 ## invitations
 
+   * need to set up various accounts for testing
+
+      * create 2 registered users => try to post invitation
+
+         * friends
+
+         * not friends
+
+      * create 3 registered users => try to post invitation
+
+         * friends
+
+         * not friends
+
+      * create 1 registered user, try to post invitation to an email of non registered user (do I have a test email)
+
+         * friends
+
+         * not friends
+
+      * create 1 registered user, try to post invitation to 2 emails of non registered user (do I have a test email)
+
+         * friends
+
+         * not friends
+
+      * create 3 registered users => try to post invitation (2 internal + 2 emails of non registered users)
+
+         * friends
+
+         * not friends
+
    * send invitation to user
 
       * X-email array (recipients) should not be empty
