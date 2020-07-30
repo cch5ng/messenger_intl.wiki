@@ -34,6 +34,8 @@
 
 ## invitations
 
+   * create a test email for sending test emails; set up some kind of script so once a week maybe its inbox gets cleared (don't want to overflow the storage)
+
    * need to set up various accounts for testing
 
       * create 2 registered users => try to post invitation
