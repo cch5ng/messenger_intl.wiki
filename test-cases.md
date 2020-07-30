@@ -38,33 +38,29 @@
 
       * create 2 registered users => try to post invitation
 
-         * friends
+         * pass if there is no existing invitation
 
-         * not friends
+         * fail if there is an existing invitation
 
       * create 3 registered users => try to post invitation
+         * pass if there is no existing invitation
 
-         * friends
-
-         * not friends
+         * fail if there is an existing invitation
 
       * create 1 registered user, try to post invitation to an email of non registered user (do I have a test email)
+         * pass if there is no existing invitation
 
-         * friends
-
-         * not friends
+         * fail if there is an existing invitation
 
       * create 1 registered user, try to post invitation to 2 emails of non registered user (do I have a test email)
+         * pass if there is no existing invitation
 
-         * friends
-
-         * not friends
+         * fail if there is an existing invitation
 
       * create 3 registered users => try to post invitation (2 internal + 2 emails of non registered users)
+         * pass if there is no existing invitation
 
-         * friends
-
-         * not friends
+         * fail if there is an existing invitation
 
    * send invitation to user
 
