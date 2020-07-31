@@ -1,3 +1,7 @@
+## observations
+
+* when there are a series of unexpected 401 errors, I think generally these are due to either network disconnect or timing issues waiting on multiple async requests (especially during the setup function)... might need to separate tests into smaller suites in order to reduce timing issues which cause large groups of tests to fail
+
 ## user
 
 ### X-registration
