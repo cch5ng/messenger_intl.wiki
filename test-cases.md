@@ -84,7 +84,7 @@
 
    * X-get invitations sent by user
 
-   * get invitations sent to user
+   * X-get invitations sent to user
 
    * accept invitation
 
