@@ -38,11 +38,11 @@
 
 ## invitations
 
-   * add logic to clear created invitations after test
+   * X-add logic to clear created invitations after test
 
-   * create a test email for sending test emails; set up some kind of script so once a week maybe its inbox gets cleared (don't want to overflow the storage)
+   * X-create a test email for sending test emails; set up some kind of script so once a week maybe its inbox gets cleared (don't want to overflow the storage)
 
-   * need to set up various accounts for testing
+   * X-need to set up various accounts for testing
 
       * create 2 registered users => try to post invitation
 
@@ -74,13 +74,13 @@
 
       * X-email array (recipients) should not be empty
 
-      * email array (recipients); all values should be valid emails
+      * X-email array (recipients); all values should be valid emails
 
-      * email + internal
+      * X-email + internal
 
-      * internal
+      * X-internal
 
-      * email
+      * X-email
 
    * get invitations sent to user
 
