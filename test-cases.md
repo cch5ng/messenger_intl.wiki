@@ -82,15 +82,14 @@
 
       * X-email
 
+   * X-get invitations sent by user
+
    * get invitations sent to user
-
-   * get invitations sent by user
-
-   * get user contacts
 
    * accept invitation
 
    * reject invitation
 
+   * get user contacts
 
 ## conversations
