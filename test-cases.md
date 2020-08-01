@@ -93,3 +93,13 @@
    * get user contacts
 
 ## conversations
+
+   * post conversation
+
+      * 2 users (fail if users not contacts)
+
+      * > 2 users (fail if users not all contacts)
+
+      * > 2 users (pass users all contacts and conversation is new)
+
+      * > 2 users (pass users all contacts and conversation exists)
