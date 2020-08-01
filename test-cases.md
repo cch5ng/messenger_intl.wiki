@@ -98,8 +98,14 @@
 
       * 2 users (fail if users not contacts)
 
-      * > 2 users (fail if users not all contacts)
+      * `> 2 users` (fail if users not all contacts)
 
-      * > 2 users (pass users all contacts and conversation is new)
+      * `> 2 users` (pass users all contacts and conversation is new)
 
-      * > 2 users (pass users all contacts and conversation exists)
+      * `> 2 users` (pass users all contacts and conversation exists)
+
+   * get conversation
+
+      * get for user
+
+      * get for conversation id (not sure how to automate this) ... probably in set up need to go through registration, login, invitation send/accept, post conversation, get user conversations
