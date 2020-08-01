@@ -102,11 +102,13 @@ https://stackoverflow.com/questions/28725955/how-do-i-test-a-single-file-using-j
 
       * 2 users (fail if users not contacts)
 
+      * 2 users (pass if users are contacts, no message sent); case where conversation started by clicking on an existing contact
+
       * `> 2 users` (fail if users not all contacts)
 
-      * `> 2 users` (pass users all contacts and conversation is new)
+      * `> 2 users` (pass users all contacts and conversation is new; send message)
 
-      * `> 2 users` (pass users all contacts and conversation exists)
+      * `> 2 users` (pass users all contacts and conversation exists; send message)
 
    * get conversation
 
