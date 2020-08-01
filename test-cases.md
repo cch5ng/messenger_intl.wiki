@@ -86,9 +86,9 @@
 
    * X-get invitations sent to user
 
-   * accept invitation
+   * X-accept invitation
 
-   * reject invitation
+   * X-reject invitation
 
    * get user contacts
 
