@@ -11,3 +11,5 @@ https://code.visualstudio.com/docs/nodejs/nodejs-debugging
 
 https://nodejs.org/api/debugger.html#debugger_advanced_usage
 
+https://www.toptal.com/qa/7-debugging-techniques-prod
+
