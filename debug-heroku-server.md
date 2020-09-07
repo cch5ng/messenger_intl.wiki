@@ -7,3 +7,5 @@ https://stackoverflow.com/questions/38568917/how-could-i-debug-a-node-js-app-dep
 
 https://code.visualstudio.com/docs/nodejs/nodejs-debugging
 
+https://nodejs.org/api/debugger.html#debugger_advanced_usage
+
