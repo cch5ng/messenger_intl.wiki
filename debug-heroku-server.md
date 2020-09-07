@@ -1,4 +1,6 @@
+## from terminal
 
+`heroku ps:forward 9229`
 
 
 ## ref
