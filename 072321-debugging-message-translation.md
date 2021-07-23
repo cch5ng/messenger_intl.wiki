@@ -196,3 +196,7 @@ options include:
    * there was a lot of logic on the FE chat view around which version of the chat text to render
 
    * probably have one component if the foreign language feature is supported and have another component if the foreign language is not supported; otherwise the conditions would probably get too messy internally
+
+* upgrade service
+   * figure out if I qualify automatically for free tier or can I start this without CC billing
+   * it is not worthwhile for me to risk getting billed on the service bc it is used so seldom
