@@ -173,12 +173,24 @@ Translation API error ApiError: User Rate Limit Exceeded
 
 options include:
 
-* comment out code to assume the situation is always same language chat
+* (fast) comment out code to assume the situation is always same language chat and save that to the db automatically
 
-* do a fast feature flag (global) using .env var file
+   * requires workaround on demo to turn off displaying message in translated format
+
+* (medium) do a fast feature flag (global) using .env var file plus save new msg to db automatically
 
    * eventually this would require updates to FE (see below notes)
 
-* do a more proper feature flag (requires using something like context and db?)
+* (slow) do a more proper feature flag (requires using something like context and db?)
 
    * this would also require updates to FE (a lot of impact)
+
+* FE impacts
+
+   * registration (hide the language setting and also it should not be required)
+
+   * in the right app header, should hide the toggle for language type control
+
+   * there was a lot of logic on the FE chat view around which version of the chat text to render
+
+   * probably have one component if the foreign language feature is supported and have another component if the foreign language is not supported; otherwise the conditions would probably get too messy internally
