@@ -160,3 +160,25 @@ Translation API error ApiError: User Rate Limit Exceeded
     [Symbol(kError)]: null
   }
 }
+
+## diagnosis
+
+* no errors show up in client network panel
+
+* issue is in /server/bin/www (socket.io server listener logic)
+
+   * around line 73
+
+## response
+
+options include:
+
+* comment out code to assume the situation is always same language chat
+
+* do a fast feature flag (global) using .env var file
+
+   * eventually this would require updates to FE (see below notes)
+
+* do a more proper feature flag (requires using something like context and db?)
+
+   * this would also require updates to FE (a lot of impact)
