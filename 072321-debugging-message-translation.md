@@ -165,6 +165,8 @@ Translation API error ApiError: User Rate Limit Exceeded
 
 * no errors show up in client network panel
 
+* fairly certain that the cause is I was using a free trial for the translation service but double check it and see if it should still be free or not (?)
+
 * issue is in /server/bin/www (socket.io server listener logic)
 
    * around line 73
