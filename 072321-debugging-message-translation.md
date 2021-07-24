@@ -185,6 +185,10 @@ options include:
 
    * eventually this would require updates to FE (see below notes)
 
+   * server: `FF_MESSAGE_TRANSLATION`
+
+   * client: `FF_CLIENT_MESSAGE_TRANSLATION`
+
 * (slow) do a more proper feature flag (requires using something like context and db?)
 
    * this would also require updates to FE (a lot of impact)
