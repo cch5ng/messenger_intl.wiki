@@ -195,7 +195,7 @@ options include:
 
       * verify if there is any related logic to the form submission that needs to change; think should just be able to register all new users as english lang speakers to avoid API errors (custom_hooks/useForm)
 
-      * 
+      * chat, chat header, message, message display (kind of a decision whether to add conditions within existing components or define a custom component for the current default with FF off)
 
 * (slow) do a more proper feature flag (requires using something like context and db?)
 
