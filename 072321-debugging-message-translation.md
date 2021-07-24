@@ -179,7 +179,7 @@ options include:
 
    * requires workaround on demo to turn off displaying message in translated format
 
-* (medium) do a fast feature flag (global) using .env var file plus save new msg to db automatically
+* (medium - CHOSEN) do a fast feature flag (global) using .env var file plus save new msg to db automatically
 
    * gitlab example using env vars: https://docs.gitlab.com/runner/configuration/feature-flags.html
 
@@ -188,6 +188,14 @@ options include:
    * server: `FF_MESSAGE_TRANSLATION`
 
    * client: `FF_CLIENT_MESSAGE_TRANSLATION`
+
+   * client changes
+
+      * registration view (Signup comp)
+
+      * verify if there is any related logic to the form submission that needs to change; think should just be able to register all new users as english lang speakers to avoid API errors (custom_hooks/useForm)
+
+      * 
 
 * (slow) do a more proper feature flag (requires using something like context and db?)
 
