@@ -181,6 +181,8 @@ options include:
 
 * (medium) do a fast feature flag (global) using .env var file plus save new msg to db automatically
 
+   * gitlab example using env vars: https://docs.gitlab.com/runner/configuration/feature-flags.html
+
    * eventually this would require updates to FE (see below notes)
 
 * (slow) do a more proper feature flag (requires using something like context and db?)
