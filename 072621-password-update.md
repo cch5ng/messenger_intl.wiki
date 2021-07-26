@@ -25,6 +25,11 @@ save should redirect to login view
    * store unique id to use in the url for updating a password
    * store date/time for when the unique id should expire
 
+   * db changes require updates in 2-3 places
+      * scripts used to define schemas
+      * update the current test db manually
+      * update the current prod db manually
+
 * HTTP post to save the user table > url unique id and url expiration date/time
 
 * make a SendGrid API call to deliver the email (similar to the call used in the invitation email process except the message needs to be different)
