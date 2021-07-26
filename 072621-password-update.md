@@ -47,6 +47,10 @@ save should redirect to login view
 
 ------
 
+## issues
+
+* currently sendgrid gives unauthorized error; check if TOS changed or ran up on some rate limit or need to reregister the email address
+
 ## resc
 
 ```
