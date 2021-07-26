@@ -26,9 +26,9 @@ save should redirect to login view
    * store date/time for when the unique id should expire
 
    * db changes require updates in 2-3 places
-      * scripts used to define schemas
-      * update the current test db manually
-      * update the current prod db manually
+      * update the model definition
+      * dropped the existing users table data (local test instance)
+      * TODO drop users table data (heroku instance)
 
 * HTTP post to save the user table > url unique id and url expiration date/time
 
