@@ -27,8 +27,15 @@ save should redirect to login view
 
 * HTTP post to save the user table > url unique id and url expiration date/time
 
-   * if user tries to post and the url has already expired, this should result in an error message
+* make a SendGrid API call to deliver the email (similar to the call used in the invitation email process except the message needs to be different)
 
 * HTTP put request to update the user password (this should also clear the url unique id and url expiration date/time)
+   * if user tries to put and the url has already expired, this should result in an error message
 
 ## FE
+
+* form get user email
+
+* form reset password (password, confirm password)
+
+* to login (existing component)
