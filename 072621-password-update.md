@@ -25,6 +25,10 @@ save should redirect to login view
    * store unique id to use in the url for updating a password
    * store date/time for when the unique id should expire
 
+* HTTP post to save the user table > url unique id and url expiration date/time
 
+   * if user tries to post and the url has already expired, this should result in an error message
+
+* HTTP put request to update the user password (this should also clear the url unique id and url expiration date/time)
 
 ## FE
