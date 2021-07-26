@@ -44,3 +44,13 @@ save should redirect to login view
 * form reset password (password, confirm password)
 
 * to login (existing component)
+
+------
+
+## resc
+
+```
+() => Date.now() + 24*60*60*1000
+```
+
+https://stackoverflow.com/questions/29899208/mongoose-date-field-set-default-to-date-now-n-days
