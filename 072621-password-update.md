@@ -21,7 +21,7 @@ save should redirect to login view
 
 ## BE
 
-* update the user table
+* X-update the user table
    * store unique id to use in the url for updating a password
    * store date/time for when the unique id should expire
 
@@ -30,9 +30,11 @@ save should redirect to login view
       * dropped the existing users table data (local test instance)
       * TODO drop users table data (heroku instance)
 
-* HTTP post to save the user table > url unique id and url expiration date/time
+* X-HTTP post to save the user table > url unique id and url expiration date/time
 
-* make a SendGrid API call to deliver the email (similar to the call used in the invitation email process except the message needs to be different)
+* X-make a SendGrid API call to deliver the email (similar to the call used in the invitation email process except the message needs to be different)
+
+   * not sure what to return on success/error
 
 * HTTP put request to update the user password (this should also clear the url unique id and url expiration date/time)
    * if user tries to put and the url has already expired, this should result in an error message
