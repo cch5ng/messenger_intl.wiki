@@ -45,6 +45,10 @@ save should redirect to login view
 
 * form get user email
 
+   * layout should look similar to login
+
+   * rethink the custom hook, useForm; right now I think it is only shared between the login and register views; the only difference between it and the passwordChange forms would be (1 init formValues states and 2 what needs to get validated)
+
 * form reset password (password, confirm password)
 
 * to login (existing component)
